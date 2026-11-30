@@ -10,6 +10,8 @@ Source material for editing Jan's VSL, thank-you video and FAQ videos.
 | [`vsl-reference/`](vsl-reference/) | Reference VSLs to copy the style from |
 | [`thank-you-reference/`](thank-you-reference/) | Reference thank-you videos to copy the style from |
 | [`other-creator-raw-vsl/`](other-creator-raw-vsl/) | Another creator's raw VSL (not Algo Jan), to edit in the same style |
+| [`other-creator-thank-you/`](other-creator-thank-you/) | The other creator's raw thank-you video |
+| [`other-creator-faq/`](other-creator-faq/) | The other creator's raw FAQ videos |
 | [`other-creator-edits/`](other-creator-edits/) | The other creator's edited VSL and its notes |
 | [`results-and-images/`](results-and-images/) | Student results, photos of Jan and other images / B-roll |
 | [`ricky-style-reference/`](ricky-style-reference/) | Breakdown of the design and motion graphics from Ricky's edits (rickyvideoediting), with frames |
@@ -30,6 +32,8 @@ then click **Publish release**:
 | Thank-you reference | [releases/new?tag=thank-you-reference](https://github.com/eliascroesus/algojanvsl/releases/new?tag=thank-you-reference&title=Thank-you%20reference) |
 | **Results and images** (student results, photos of Jan) | [releases/new?tag=results-and-images](https://github.com/eliascroesus/algojanvsl/releases/new?tag=results-and-images&title=Results%20and%20images) |
 | **Other creator's raw VSL** (not Algo Jan) | [releases/new?tag=other-creator-raw-vsl](https://github.com/eliascroesus/algojanvsl/releases/new?tag=other-creator-raw-vsl&title=Other%20creator%20raw%20VSL) |
+| **Other creator's thank-you video** | [releases/new?tag=other-creator-thank-you](https://github.com/eliascroesus/algojanvsl/releases/new?tag=other-creator-thank-you&title=Other%20creator%20thank-you) |
+| **Other creator's FAQ videos** | [releases/new?tag=other-creator-faq](https://github.com/eliascroesus/algojanvsl/releases/new?tag=other-creator-faq&title=Other%20creator%20FAQ) |
 
 **Pictures, screenshots and small files (under 25 MB):** open the folder on GitHub, click
 **Add file → Upload files**, drag the files in and click **Commit changes**.
